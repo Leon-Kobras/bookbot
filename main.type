@@ -1,0 +1,22 @@
+def main():
+    book_path = 'books/frankenstein.txt'
+    text = get_book_text(book_path)
+    object = get_num_chars(text)
+    print(object)
+
+def get_book_text(path):
+    with open(path) as f:
+        return f.read()
+
+
+def get_num_chars(text):
+    char={}
+    for c in text:
+        lowered = c.lower()
+        if lowered in text:
+            chars={lowered} += 1
+        else:
+            chars={lowered} =1
+    return chars
+           
+main()
